@@ -1,0 +1,21 @@
+# CSCN8020 Assignment 1 – Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core scientific computing
+numpy>=1.24.0
+
+# Reinforcement Learning environment interface
+gymnasium>=0.29.0
+
+# Visualisation
+matplotlib>=3.7.0
+
+# Jupyter Notebook
+jupyter>=1.0.0
+notebook>=7.0.0
+ipykernel>=6.0.0
+nbformat>=5.9.0
+nbconvert>=7.0.0
+
+# Utility (standard library, listed for clarity)
+# json, logging, os, time, datetime, copy — all stdlib
